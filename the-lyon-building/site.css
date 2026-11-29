@@ -68,6 +68,16 @@ figcaption { margin-top: 10px; font-size: 14px; line-height: 1.45; font-style: i
 .pair { display: flex; flex-wrap: wrap; gap: 40px; margin: 8px auto 72px; max-width: 980px; }
 .pair figure { margin: 0; flex: 1 1 380px; }
 
+/* split rows: picture beside text */
+.split { display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start; padding: 0 0 72px; }
+.split.reverse { flex-direction: row-reverse; }
+.split figure { margin: 0; flex: 1 1 440px; max-width: 600px; }
+.split.lead figure { flex: 1 1 560px; max-width: 680px; }
+.split .text { flex: 999 1 380px; min-width: 0; }
+.split .text h2 { margin-top: 4px; }
+.split .text p { margin: 0 0 22px; }
+.split .text p + h2 { margin-top: 40px; }
+
 /* history */
 .era {
   display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start;
