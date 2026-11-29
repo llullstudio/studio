@@ -1,14 +1,110 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>The Lyon Building: moved</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lyon Building, Saint Augustine</title>
+<meta name="description" content="The Lyon Building, at King and Saint George Streets in Saint Augustine, Florida. Begun in 1886, completed in 1887.">
 <meta name="robots" content="noindex">
-<link rel="canonical" href="https://llull.studio/the-lyon-book/">
-<meta http-equiv="refresh" content="0; url=/the-lyon-book/">
-<script>location.replace('/the-lyon-book/' + location.search + location.hash);</script>
+<link rel="canonical" href="https://llull.studio/the-lyon-building/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Sanchez&display=swap">
+<style>
+:root {
+  --espresso: #2A1A0A;
+  --cream: #F1EDE6;
+  --door-green: #303B39;
+  --gold: #C9A44C;
+  --terracotta: #B9644B;
+  --muted: #5C4A38;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #fff; color: var(--espresso); }
+body { font-family: "PT Serif", Georgia, serif; }
+a { color: var(--espresso); text-decoration: none; }
+a:hover { color: var(--terracotta); }
+
+.masthead { background: var(--cream); display: flex; justify-content: center; padding: 56px 24px 40px; }
+.masthead a { display: block; width: 100%; max-width: 380px; }
+.masthead img { display: block; width: 100%; height: auto; }
+
+nav { background: var(--door-green); border-top: 3px solid var(--gold); }
+nav ul {
+  list-style: none; margin: 0 auto; padding: 22px 24px; max-width: 1180px;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 36px;
+  font-size: 14px; letter-spacing: 0.22em; text-transform: uppercase;
+}
+nav a { color: var(--cream); }
+nav a:hover { color: var(--gold); }
+nav .sep { color: var(--gold); }
+nav .resident { color: var(--gold); display: inline-flex; align-items: center; gap: 8px; }
+
+main { max-width: 1180px; margin: 0 auto; padding: 72px 32px 96px; }
+h1 {
+  margin: 0 0 64px; text-align: center; font-family: "Sanchez", Georgia, serif; font-weight: 400;
+  font-size: clamp(24px, 2.6vw, 36px); line-height: 1.2;
+}
+.intro { display: flex; flex-wrap: wrap; gap: 56px 64px; align-items: flex-start; }
+.intro figure { margin: 0; flex: 1 1 440px; max-width: 540px; }
+.intro figure img { display: block; width: 100%; height: auto; }
+.intro .text { flex: 999 1 420px; min-width: 0; padding-top: 8px; }
+.intro p { margin: 0 0 28px; font-size: clamp(19px, 1.9vw, 27px); line-height: 1.5; }
+.intro p:last-of-type { margin-bottom: 44px; }
+.more {
+  display: inline-block; font-size: 14px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--terracotta); border-bottom: 2px solid var(--terracotta); padding-bottom: 4px;
+}
+
+@media (max-width: 640px) {
+  .masthead { padding: 36px 24px 28px; }
+  .masthead a { max-width: 310px; }
+  nav ul { gap: 10px 20px; font-size: 12px; letter-spacing: 0.16em; }
+  nav .sep { display: none; }
+  main { padding: 48px 20px 64px; }
+  h1 { margin-bottom: 40px; }
+}
+</style>
 </head>
 <body>
-<p>The book has moved to <a href="/the-lyon-book/">llull.studio/the-lyon-book/</a>.</p>
+
+<header class="masthead">
+  <a href="/the-lyon-building/" aria-label="The Lyon Building, home">
+    <img src="img/lyon-masthead.svg" alt="The Lyon Building, 1886, 210 Saint George St" width="309" height="121">
+  </a>
+</header>
+
+<nav aria-label="Main">
+  <ul>
+    <li><a href="#">History</a></li>
+    <li class="sep" aria-hidden="true">|</li>
+    <li><a href="#">The Building</a></li>
+    <li class="sep" aria-hidden="true">|</li>
+    <li><a href="#">Franklin W. Smith</a></li>
+    <li class="sep" aria-hidden="true">|</li>
+    <li><a href="#">The Weaver Gallery</a></li>
+    <li class="sep" aria-hidden="true">|</li>
+    <li><a href="#" class="resident"><svg aria-hidden="true" width="11" height="13" viewBox="0 0 11 13" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="0.7" y="5.7" width="9.6" height="6.6" rx="1"/><path d="M2.8 5.7V3.9a2.7 2.7 0 0 1 5.4 0v1.8"/></svg>Resident Access</a></li>
+  </ul>
+</nav>
+
+<main>
+  <h1>King &amp; Saint George Streets, Saint&nbsp;Augustine, Florida</h1>
+
+  <div class="intro">
+    <figure>
+      <img src="img/entrance-saint-george.png" width="1056" height="1888" alt="Line drawing of the Lyon Building's Saint George Street entrance: the upper window, the W. Lyon &amp; Co. sign, the 210 plaque, lanterns either side, and paired doors with the building's name lettered on the glass">
+    </figure>
+    <div class="text">
+      <p>The Lyon Building was begun in 1886 for the heirs of Walter Lyon, a St. Augustine merchant, and completed the following year. Its walls are two feet of poured concrete, the material Franklin W. Smith had just brought to the city, and its King Street front was designed to read as one block with Smith’s Casa Monica Hotel next door, with which it still shares a wall.</p>
+      <p>For a century it held shops, offices and hotel rooms across from the Plaza de la Constitución, laid out in 1573, the oldest public square in America. Shops still open onto the street; since 2003 the floors above have been eighteen private homes.</p>
+      <a href="#" class="more">Read the history →</a>
+    </div>
+  </div>
+</main>
+
+<script data-goatcounter="https://llull.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
