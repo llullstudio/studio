@@ -77,7 +77,7 @@ footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
 .split { display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start; padding: 0 0 72px; }
 .split.reverse { flex-direction: row-reverse; }
 .split figure { margin: 0; flex: 1 1 440px; max-width: 600px; }
-.split.lead figure { flex: 1 1 560px; max-width: 680px; }
+.split.lead figure { flex: 1 1 630px; max-width: 680px; }
 .split .text { flex: 999 1 380px; min-width: 0; }
 .split .text h2 { margin-top: 4px; }
 .split .text p { margin: 0 0 22px; }
