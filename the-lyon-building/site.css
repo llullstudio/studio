@@ -16,7 +16,8 @@ img { display: block; max-width: 100%; height: auto; }
 
 .masthead { background: var(--cream); display: flex; justify-content: center; padding: 56px 24px 40px; }
 .masthead a { display: block; width: 100%; max-width: 380px; }
-.masthead img { width: 100%; }
+.masthead img { width: 100%; transition: opacity 0.2s ease; }
+.masthead a:hover img, .masthead a:focus-visible img { opacity: 0.72; }
 
 nav { background: var(--door-green); border-top: 3px solid var(--gold); }
 nav ul {
@@ -43,6 +44,10 @@ p { font-size: clamp(17px, 1.35vw, 20px); line-height: 1.6; }
   margin: 0 0 8px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--terracotta);
 }
 figcaption { margin-top: 10px; font-size: 14px; line-height: 1.45; font-style: italic; color: var(--muted); }
+
+footer { background: var(--cream); border-top: 3px solid var(--gold); padding: 36px 24px 44px; text-align: center; }
+footer p { margin: 0 auto 8px; max-width: 720px; font-size: 15px; line-height: 1.6; color: var(--muted); }
+footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
 
 /* landing */
 .intro { display: flex; flex-wrap: wrap; gap: 56px 64px; align-items: flex-start; }
