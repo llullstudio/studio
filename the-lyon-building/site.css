@@ -22,13 +22,15 @@ img { display: block; max-width: 100%; height: auto; }
 nav { background: var(--door-green); border-top: 3px solid var(--gold); }
 nav ul {
   list-style: none; margin: 0 auto; padding: 22px 24px; max-width: 1180px;
-  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 36px;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 32px;
   font-size: 14px; letter-spacing: 0.22em; text-transform: uppercase;
 }
 nav a { color: var(--cream); }
 nav a:hover, nav a[aria-current="page"] { color: var(--gold); }
 nav .sep { color: var(--gold); }
 nav .resident { color: var(--gold); display: inline-flex; align-items: center; gap: 8px; }
+nav .home { display: inline-flex; align-items: center; padding: 10px; margin: -10px; }
+nav .home svg { position: relative; top: 2px; }
 
 main { max-width: 1180px; margin: 0 auto; padding: 72px 32px 96px; }
 h1 {
