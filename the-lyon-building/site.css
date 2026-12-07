@@ -44,6 +44,8 @@ p { font-size: clamp(17px, 1.35vw, 20px); line-height: 1.6; }
   margin: 0 0 8px; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--terracotta);
 }
 figcaption { margin-top: 10px; font-size: 14px; line-height: 1.45; font-style: italic; color: var(--muted); }
+figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+figcaption a:hover { color: var(--terracotta); }
 
 footer { background: var(--cream); border-top: 3px solid var(--gold); padding: 36px 24px 44px; text-align: center; }
 footer p { margin: 0 auto 8px; max-width: 720px; font-size: 15px; line-height: 1.6; color: var(--muted); }
@@ -78,6 +80,7 @@ footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
 .split.reverse { flex-direction: row-reverse; }
 .split figure { margin: 0; flex: 1 1 440px; max-width: 600px; }
 .split.lead figure { flex: 1 1 630px; max-width: 680px; }
+.split.portrait figure { flex: 0 1 340px; max-width: 340px; }
 .split .text { flex: 999 1 380px; min-width: 0; }
 .split .text h2 { margin-top: 4px; }
 .split .text p { margin: 0 0 22px; }
@@ -104,4 +107,6 @@ footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
   .lede { margin: -16px auto 48px; }
   .hero { margin-bottom: 56px; }
   .era { padding: 40px 0; }
+  .band .pan { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .band .pan img { width: auto; max-width: none; height: 220px; }
 }
