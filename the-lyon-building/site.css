@@ -164,3 +164,39 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .lb-bar { flex-wrap: wrap; justify-content: center; }
   .lb-cap { order: -1; flex-basis: 100%; }
 }
+
+/* Map with pins (The Building) */
+.map { margin: 0 auto 96px; max-width: 1180px; }
+.map-frame { position: relative; }
+.map-frame img { display: block; width: 100%; height: auto; }
+.pins { list-style: none; margin: 0; padding: 0; }
+.pin { position: absolute; left: var(--x); top: var(--y); width: 0; height: 0; }
+.pin::before {
+  content: ""; position: absolute; left: -11px; top: -27px; width: 22px; height: 22px; box-sizing: border-box;
+  background: var(--espresso); border: 2px solid var(--cream); border-radius: 50% 50% 50% 0; transform: rotate(-45deg);
+  box-shadow: 0 2px 4px rgba(42, 26, 10, 0.35);
+}
+.pin::after { content: ""; position: absolute; left: -4px; top: -20px; width: 8px; height: 8px; border-radius: 50%; background: var(--cream); }
+.pin.lyon::before { left: -14px; top: -34px; width: 28px; height: 28px; background: var(--gold); border-color: var(--espresso); }
+.pin.lyon::after { left: -5px; top: -25px; width: 10px; height: 10px; background: var(--espresso); }
+.pin .label {
+  position: absolute; left: 18px; top: -30px; white-space: nowrap;
+  font: 15px/1 "Sanchez", Georgia, serif; color: var(--espresso);
+  padding: 6px 10px; background: rgba(241, 237, 230, 0.95); border: 1px solid rgba(42, 26, 10, 0.28);
+  box-shadow: 0 1px 3px rgba(42, 26, 10, 0.15);
+}
+.pin .label.left { left: auto; right: 18px; }
+.pin.lyon .label { top: -36px; border-color: var(--gold); border-width: 2px; }
+.pin .n { display: none; }
+.map-key { display: none; }
+.map figcaption { margin-top: 16px; text-align: center; }
+@media (max-width: 760px) {
+  .pin::before { left: -9px; top: -22px; width: 18px; height: 18px; border-width: 1.5px; }
+  .pin.lyon::before { left: -11px; top: -27px; width: 22px; height: 22px; }
+  .pin::after, .pin.lyon::after { display: none; }
+  .pin .n { display: block; position: absolute; left: -6px; top: -19px; width: 12px; text-align: center; font: 10px/1 "PT Serif", Georgia, serif; color: var(--cream); }
+  .pin.lyon .n { top: -22px; color: var(--espresso); }
+  .pin .label { position: absolute; width: 1px; height: 1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); }
+  .map-key { display: block; margin: 18px 0 0; padding-left: 26px; font-size: 16px; line-height: 1.7; }
+  .map-key li::marker { font-family: "Sanchez", Georgia, serif; color: var(--muted); }
+}
