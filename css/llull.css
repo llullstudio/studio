@@ -1,0 +1,72 @@
+/* llUll Studio: shared layer.
+   Type (self-hosted Libre Baskerville), palette defaults, the inner-page masthead
+   (compact lockup in its ridge band, hover reveal) and the footer.
+   Page-specific rules stay inline in each page and load after this file. */
+
+@font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/libre-baskerville-400.woff2) format('woff2')}
+@font-face{font-family:'Libre Baskerville';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/libre-baskerville-400i.woff2) format('woff2')}
+@font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/libre-baskerville-700.woff2) format('woff2')}
+
+:root{
+  --paper:#fdfcfa; --paper-2:#f4f0ea;
+  --ink:#1a1613; --ink-mid:#4a423c; --ink-soft:#8a8078;
+  --terracotta:#b9644b; --terracotta-deep:#9c4d36;
+  --rule:rgba(26,22,19,.14);
+  --serif:'Libre Baskerville','Baskerville','Georgia',serif;
+}
+html{overflow-x:hidden}
+
+/* ── inner-page masthead ─────────────────────────────────────
+   The ridge field is part of the home link, so the whole band is clickable.
+   It is cropped to the band: it ends at the rule and never runs under the title.
+   Geometry is in units of the lockup height (--wm); the texture is drawn for it
+   by _project/wordmark/texture_inner.py (emblem centre 358,210 of 1520x410 at 2x). */
+.site-head{
+  --wm:clamp(3rem,6vw,3.5rem);
+  --mt:clamp(2.25rem,5vw,3.5rem);
+  --mb:clamp(1.5rem,3.5vw,2.25rem);
+  --wrap-max:72rem;                    /* must match the page's .wrap */
+  --wrap-pad:clamp(1.25rem,5vw,3rem);
+  padding:var(--mt) 0 var(--mb);
+  border-bottom:1px solid var(--rule);
+}
+.site-head .wordmark{position:relative;display:block;width:max-content;line-height:0;isolation:isolate;border:0;-webkit-tap-highlight-color:transparent}
+.site-head .wordmark img{display:block;height:var(--wm);width:auto}
+.site-head .wordmark::before{
+  content:"";position:absolute;z-index:-1;
+  top:calc(-1 * var(--mt));bottom:calc(-1 * var(--mb));
+  left:calc(var(--wm) * -2.74967);
+  /* full texture width, but never past the right edge of the viewport (no sideways scroll on phones) */
+  width:min(calc(var(--wm) * 13.57143), calc(100vw - var(--wrap-pad) - max(0px, (100vw - var(--wrap-max)) / 2) + var(--wm) * 2.74967));
+  background:url(/img/wordmark-ridges.webp) 0 calc(var(--mt) - var(--wm) * 1.375)/calc(var(--wm) * 13.57143) auto no-repeat;
+  -webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 1.5rem),transparent);
+  mask-image:linear-gradient(to bottom,#000 calc(100% - 1.5rem),transparent);
+}
+.site-head .wordmark:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:8px}
+
+/* the solid letters (terracotta U, ink l's): hidden, fade in slowly on hover, fade out slower on leave */
+.reveal{position:absolute;left:0;top:0;opacity:0;pointer-events:none;transition:opacity 3.2s ease-in-out}
+@media (hover:hover){
+  .site-head .wordmark:hover .reveal{opacity:1;transition-duration:2.2s}
+}
+.site-head .wordmark:focus-visible .reveal{opacity:1;transition-duration:2.2s}
+/* touch screens have no hover: reveal once, slowly, after the page settles */
+@media (hover:none){
+  .site-head .reveal{animation:wm-once 7s ease-in-out 1s both}
+}
+@keyframes wm-once{0%{opacity:0}30%,62%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  .site-head .reveal{opacity:1;transition:none;animation:none}
+}
+
+/* ── footer ─────────────────────────────────────────────── */
+.site-foot{
+  margin-top:clamp(3.5rem,7vw,5.5rem);padding:1.5rem 0 3.5rem;border-top:1px solid var(--rule);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 2rem;
+  font-size:.8rem;line-height:1.5;color:var(--ink-soft);
+}
+.site-foot a{color:var(--terracotta-deep);border:0;text-decoration:none}
+.site-foot a:hover{color:var(--ink)}
+.site-foot .home{display:inline-flex;align-items:center;gap:.65rem}
+.site-foot .mark{display:block;width:1.4rem;height:1.4rem;flex:none}
+.site-foot .meta{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem}

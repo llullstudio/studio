@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fdfcfa">
 <title>The Lyon Building · llUll Press</title>
 <script data-goatcounter="https://llull.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <meta name="description" content="llUll Press publishes carefully researched works of history, architecture, and epistemology. The Lyon Building: A Corner In History.">
@@ -16,9 +18,7 @@
 <meta property="og:url" content="https://llull.studio/the-lyon-book/">
 <meta property="og:image" content="https://llull.studio/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/css/llull.css">
 <style>
 /* ──────────────────────────────────────────────────────────────
    llUll Press — llull.studio
@@ -60,6 +60,7 @@ a{color:var(--terracotta-deep);text-decoration:none;border-bottom:1px solid rgba
 a:hover{border-bottom-color:var(--terracotta-deep)}
 a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px;border-radius:1px}
 
+.site-head{--wrap-max:64rem;--wrap-pad:clamp(1.35rem,5vw,3rem)}
 .wrap{
   max-width:64rem;
   margin:0 auto;
@@ -76,28 +77,6 @@ a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px;bord
   line-height:1.6;
 }
 
-/* ── masthead ────────────────────────────────────────────── */
-.masthead{
-  padding:clamp(2.25rem,5vw,3.5rem) 0 clamp(1.75rem,4vw,2.5rem);
-  display:flex;
-  flex-wrap:wrap;
-  align-items:baseline;
-  justify-content:space-between;
-  gap:.35rem 2rem;
-  border-bottom:1px solid var(--rule);
-}
-.wordmark{
-  display:inline-block;
-  line-height:0;
-  color:var(--ink);
-  border-bottom:0;
-}
-.wordmark img{display:block;height:clamp(3rem,6vw,3.5rem);width:auto}
-.seat{
-  font-size:.82rem;
-  font-style:italic;
-  color:var(--ink-soft);
-}
 
 /* ── hero ────────────────────────────────────────────────── */
 .book{
@@ -251,18 +230,6 @@ a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px;bord
   line-height:1.7;
 }
 
-/* ── footer ──────────────────────────────────────────────── */
-footer{
-  margin-top:clamp(3.25rem,6vw,5rem);
-  padding:1.5rem 0 3.5rem;
-  border-top:1px solid var(--rule);
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  gap:.4rem 2rem;
-  font-size:.8rem;
-  color:var(--ink-soft);
-}
 
 /* ── narrow ──────────────────────────────────────────────── */
 @media (max-width:46rem){
@@ -279,8 +246,8 @@ footer{
 
 <div class="wrap">
 
-  <header class="masthead">
-    <a class="wordmark" href="/"><img src="/img/llull-studio-lockup-compact.svg" width="1349" height="432" alt="llUll Studio, home"></a>
+  <header class="site-head">
+    <a class="wordmark" href="/"><img src="/img/llull-studio-lockup-rings.svg" width="1349" height="432" alt="llUll Studio, home"><img class="reveal" src="/img/llull-studio-solid-compact.svg" width="1349" height="432" alt=""></a>
   </header>
 
   <main>
@@ -350,9 +317,9 @@ footer{
 
   </main>
 
-  <footer>
-    <span>llUll Press · St.&nbsp;Augustine, Florida · an imprint of <a href="/">llUll Studio</a></span>
-    <span>© 2026</span>
+  <footer class="site-foot">
+    <a class="home" href="/"><img class="mark" src="/favicon.svg" width="22" height="22" alt=""><span>← Gallery</span></a>
+    <span class="meta"><span>llUll Press · St.&nbsp;Augustine, Florida</span><a href="https://www.youtube.com/@llull.studio">YouTube</a><span>© 2026</span></span>
   </footer>
 
 </div>

@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fdfcfa">
 <title>The Cuckoo Protocol · llUll Studio</title>
 <script data-goatcounter="https://llull.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <meta name="description" content="The Cuckoo Protocol, a video essay: how the same studio made Andor and broke Luke Skywalker.">
@@ -16,9 +18,7 @@
 <meta property="og:url" content="https://llull.studio/cuckoo-protocol/">
 <meta property="og:image" content="https://llull.studio/cuckoo-protocol/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/css/llull.css">
 <style>
 :root{
   --paper:#fdfcfa; --paper-2:#f4f0ea;
@@ -34,9 +34,6 @@ a{color:var(--terracotta-deep);text-decoration:none}
 a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
 .wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
 .eyebrow{font-size:.64rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terracotta);line-height:1.6}
-.masthead{padding:clamp(2.25rem,5vw,3.5rem) 0 clamp(1.5rem,3.5vw,2.25rem);border-bottom:1px solid var(--rule)}
-.wordmark{font-size:1.45rem;font-weight:700;color:var(--ink);display:inline-block;line-height:0}
-.wordmark img{display:block;height:clamp(3rem,6vw,3.5rem);width:auto}
 .head{padding:clamp(2.5rem,6vw,4rem) 0 0}
 .head h1{font-size:clamp(1.9rem,4.6vw,2.7rem);font-weight:700;line-height:1.12;margin:.6rem 0 .4rem}
 .head .sub{font-style:italic;color:var(--terracotta);font-size:1.05rem}
@@ -47,15 +44,13 @@ a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
 .text p{color:var(--ink-mid)}
 .text p + p{margin-top:1rem}
 .note{font-size:.84rem;font-style:italic;color:var(--ink-soft)}
-footer{margin-top:clamp(3.5rem,7vw,5.5rem);padding:1.5rem 0 3.5rem;border-top:1px solid var(--rule);
-  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;font-size:.8rem;color:var(--ink-soft)}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-  <header class="masthead">
-    <a class="wordmark" href="/"><img src="/img/llull-studio-lockup-compact.svg" width="1349" height="432" alt="llUll Studio, home"></a>
+  <header class="site-head">
+    <a class="wordmark" href="/"><img src="/img/llull-studio-lockup-rings.svg" width="1349" height="432" alt="llUll Studio, home"><img class="reveal" src="/img/llull-studio-solid-compact.svg" width="1349" height="432" alt=""></a>
   </header>
 
   <main>
@@ -78,9 +73,9 @@ footer{margin-top:clamp(3.5rem,7vw,5.5rem);padding:1.5rem 0 3.5rem;border-top:1p
     </div>
   </main>
 
-  <footer>
-    <a href="/">← llUll Studio</a>
-    <span>© 2026</span>
+  <footer class="site-foot">
+    <a class="home" href="/"><img class="mark" src="/favicon.svg" width="22" height="22" alt=""><span>← Gallery</span></a>
+    <span class="meta"><a href="https://www.youtube.com/@llull.studio">YouTube</a><span>© 2026</span></span>
   </footer>
 
 </div>

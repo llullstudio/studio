@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fdfcfa">
 <title>Semantic Mirror · llUll Studio</title>
 <script data-goatcounter="https://llull.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<meta name="description" content="Semantic Mirror: A framed artwork that listens to the room and reflects the gist of what's said as slowly evolving abstract forms. Freeze it, and the meaning can be read back from the image.">
+<meta name="description" content="Semantic Mirror: A framed artwork that turns the gist of a conversation, not its words, into slowly evolving forms. Freeze it, and the meaning can be read back from the image. The film runs on a scripted conversation.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://llull.studio/semantic-mirror/">
 <meta property="og:type" content="video.other">
 <meta property="og:site_name" content="llUll Studio">
 <meta property="og:title" content="Semantic Mirror">
-<meta property="og:description" content="A framed artwork that listens to the room and reflects the gist of what's said as slowly evolving abstract forms. Freeze it, and the meaning can be read back from the image.">
+<meta property="og:description" content="A framed artwork that turns the gist of a conversation, not its words, into slowly evolving forms. Freeze it, and the meaning can be read back from the image. The film runs on a scripted conversation.">
 <meta property="og:url" content="https://llull.studio/semantic-mirror/">
 <meta property="og:image" content="https://llull.studio/img/semantic-mirror.jpg">
 <meta property="og:video" content="https://llull.studio/semantic-mirror/semantic-mirror.mp4">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/css/llull.css">
 <style>
 :root{
   --paper:#fdfcfa; --paper-2:#f4f0ea;
@@ -36,9 +36,6 @@ a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
 .wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
 .eyebrow{font-size:.64rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terracotta);line-height:1.6}
 
-.masthead{padding:clamp(2.25rem,5vw,3.5rem) 0 clamp(1.5rem,3.5vw,2.25rem);border-bottom:1px solid var(--rule)}
-.wordmark{font-size:1.45rem;font-weight:700;color:var(--ink);display:inline-block;line-height:0}
-.wordmark img{display:block;height:clamp(3rem,6vw,3.5rem);width:auto}
 
 .piece{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:clamp(2rem,5vw,4.5rem);
   align-items:start;padding:clamp(2.5rem,6vw,4rem) 0 0}
@@ -51,20 +48,29 @@ a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
   box-shadow:0 0 0 1px rgba(26,22,19,.10),0 16px 36px -18px rgba(26,22,19,.36)}
 .player figcaption{margin-top:.85rem;font-size:.8rem;font-style:italic;color:var(--ink-soft);line-height:1.6}
 
-footer{margin-top:clamp(3.5rem,7vw,5.5rem);padding:1.5rem 0 3.5rem;border-top:1px solid var(--rule);
-  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;font-size:.8rem;color:var(--ink-soft)}
+
+.more{margin-top:clamp(3.5rem,8vw,5.5rem);padding-top:clamp(2rem,5vw,3rem);border-top:1px solid var(--rule)}
+.more h2{font-size:clamp(1.3rem,2.6vw,1.6rem);font-weight:700;line-height:1.2;margin:.55rem 0 .8rem;text-wrap:balance}
+.more p:not(.eyebrow){color:var(--ink-mid);max-width:34em}
+.more figure img{display:block;width:100%;height:auto;aspect-ratio:1/1;background:var(--paper-2);box-shadow:0 0 0 1px rgba(26,22,19,.10)}
+.more figcaption{margin-top:.55rem;font-size:.8rem;font-style:italic;color:var(--ink-soft);line-height:1.45}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.75rem,2vw,1.25rem);margin-top:1.6rem}
+.skin{display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
 
 @media (max-width:52rem){
   .piece{grid-template-columns:1fr}
   .player{max-width:26rem}
+  .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .skin{grid-template-columns:1fr}
+  .skin figure{max-width:22rem}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
 
-  <header class="masthead">
-    <a class="wordmark" href="/"><img src="/img/llull-studio-lockup-compact.svg" width="1349" height="432" alt="llUll Studio, home"></a>
+  <header class="site-head">
+    <a class="wordmark" href="/"><img src="/img/llull-studio-lockup-rings.svg" width="1349" height="432" alt="llUll Studio, home"><img class="reveal" src="/img/llull-studio-solid-compact.svg" width="1349" height="432" alt=""></a>
   </header>
 
   <main class="piece">
@@ -85,9 +91,30 @@ footer{margin-top:clamp(3.5rem,7vw,5.5rem);padding:1.5rem 0 3.5rem;border-top:1p
     </figure>
   </main>
 
-  <footer>
-    <a href="/">← llUll Studio</a>
-    <span>© 2026</span>
+  <section class="more states" aria-labelledby="states-h">
+    <p class="eyebrow">Biomorph · From the film</p>
+    <h2 id="states-h">Four frozen moments</h2>
+    <p>Each frame carries its record in the roots, the field of marks under the stem. The decoder reads only that; the forms above are free to interpret.</p>
+    <div class="strip">
+      <figure><img src="state-warm.webp" width="480" height="480" loading="lazy" alt="The biomorph after a kind remark: a red core with forms reaching out on long stems."><figcaption>Warmth</figcaption></figure>
+      <figure><img src="state-thorns.webp" width="480" height="480" loading="lazy" alt="The biomorph after an insult: thorns along the top edge of the frame, the core gone purple."><figcaption>An insult grows thorns</figcaption></figure>
+      <figure><img src="state-rest.webp" width="480" height="480" loading="lazy" alt="The biomorph in silence: a small core and faded husks, settling back toward rest."><figcaption>Silence: settling toward rest</figcaption></figure>
+      <figure><img src="state-bloom.webp" width="480" height="480" loading="lazy" alt="The biomorph in full growth: a flower, an eye-form and pale leaves linked by red tendrils above a dense field of roots."><figcaption>The game turns real</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="more skin" aria-labelledby="birds-h">
+    <figure><img src="skin-birds.webp" width="960" height="960" loading="lazy" alt="Trial still for the Birds skin: two white origami birds, one perched and one in flight, on twine wires strung between wooden posts against a pale grey sky."><figcaption>Trial still</figcaption></figure>
+    <div>
+      <p class="eyebrow">Another skin · In development</p>
+      <h2 id="birds-h">Birds</h2>
+      <p>Same gist, different skin. Folded-paper birds arrive, sit together, preen and leave along old wires, and carry what is said. The sky and the light carry the mood; small drifting marks keep the record. A bird that fades unfolds into a flat sheet and drifts down.</p>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <a class="home" href="/"><img class="mark" src="/favicon.svg" width="22" height="22" alt=""><span>← Gallery</span></a>
+    <span class="meta"><a href="https://www.youtube.com/@llull.studio">YouTube</a><span>© 2026</span></span>
   </footer>
 
 </div>

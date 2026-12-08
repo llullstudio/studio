@@ -1,5 +1,5 @@
-# llull.studio — llUll press
+# llull.studio is not indexed: every page carries <meta name="robots" content="noindex">.
+# Crawling stays open on purpose. A crawler blocked here could not read that tag,
+# and an already-known page could linger in results.
 User-agent: *
 Allow: /
-
-Sitemap: https://llull.studio/sitemap.xml

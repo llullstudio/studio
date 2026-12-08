@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fdfcfa">
 <title>Orcas Vortex · llUll Studio</title>
 <script data-goatcounter="https://llull.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <meta name="description" content="Orcas Vortex: four Spotify playlists tuned to a rumored energy vortex off Eastsound, Orcas Island: Late Night, Hypnotic, Relax and Lounge.">
@@ -16,9 +18,7 @@
 <meta property="og:url" content="https://llull.studio/orcas-vortex/">
 <meta property="og:image" content="https://llull.studio/img/orcas-vortex.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="/css/llull.css">
 <style>
 :root{
   --paper:#fdfcfa; --paper-2:#f4f0ea;
@@ -34,9 +34,6 @@ a{color:var(--terracotta-deep);text-decoration:none}
 a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
 .wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
 .eyebrow{font-size:.64rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terracotta);line-height:1.6}
-.masthead{padding:clamp(2.25rem,5vw,3.5rem) 0 clamp(1.5rem,3.5vw,2.25rem);border-bottom:1px solid var(--rule)}
-.wordmark{font-size:1.45rem;font-weight:700;color:var(--ink);display:inline-block;line-height:0}
-.wordmark img{display:block;height:clamp(3rem,6vw,3.5rem);width:auto}
 .intro{padding:clamp(2.5rem,6vw,4rem) 0 0;max-width:36rem}
 .intro h1{font-size:clamp(1.9rem,4.6vw,2.7rem);font-weight:700;line-height:1.12;margin:.6rem 0 1.1rem}
 .intro p:not(.eyebrow){color:var(--ink-mid)}
@@ -49,8 +46,6 @@ a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
 .label{display:block;margin-top:.8rem;font-size:.95rem}
 .line{display:block;margin-top:.2rem;font-size:.82rem;font-style:italic;color:var(--ink-mid);line-height:1.5}
 .listen{display:block;margin-top:.35rem;font-size:.75rem;color:var(--terracotta-deep)}
-footer{margin-top:clamp(3.5rem,7vw,5.5rem);padding:1.5rem 0 3.5rem;border-top:1px solid var(--rule);
-  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;font-size:.8rem;color:var(--ink-soft)}
 @media (min-width:44rem){.covers{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 </style>
@@ -58,13 +53,13 @@ footer{margin-top:clamp(3.5rem,7vw,5.5rem);padding:1.5rem 0 3.5rem;border-top:1p
 <body>
 <div class="wrap">
 
-  <header class="masthead">
-    <a class="wordmark" href="/"><img src="/img/llull-studio-lockup-compact.svg" width="1349" height="432" alt="llUll Studio, home"></a>
+  <header class="site-head">
+    <a class="wordmark" href="/"><img src="/img/llull-studio-lockup-rings.svg" width="1349" height="432" alt="llUll Studio, home"><img class="reveal" src="/img/llull-studio-solid-compact.svg" width="1349" height="432" alt=""></a>
   </header>
 
   <main>
     <div class="intro">
-      <p class="eyebrow">Orcas Island · Playlists</p>
+      <p class="eyebrow">Playlists · Orcas Island</p>
       <h1>Orcas Vortex</h1>
       <p>Indian Island is a two-acre rock in Fishing Bay, just off Eastsound on Orcas Island. A few days a year a minus tide uncovers a tombolo, a path of sand and gravel, and for about two hours you can walk out to it.</p>
       <p>Island lore places an Atlantean energy vortex somewhere in East Sound but nobody has measured it.</p>
@@ -98,9 +93,9 @@ footer{margin-top:clamp(3.5rem,7vw,5.5rem);padding:1.5rem 0 3.5rem;border-top:1p
     </div>
   </main>
 
-  <footer>
-    <a href="/">← llUll Studio</a>
-    <span>© 2026</span>
+  <footer class="site-foot">
+    <a class="home" href="/"><img class="mark" src="/favicon.svg" width="22" height="22" alt=""><span>← Gallery</span></a>
+    <span class="meta"><a href="https://www.youtube.com/@llull.studio">YouTube</a><span>© 2026</span></span>
   </footer>
 
 </div>

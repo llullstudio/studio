@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fdfcfa">
+<title>Not here · llUll Studio</title>
+<script>
+/* One 404 page serves the whole domain. Misses under the Lyon Building site go to that site's home, not to llUll branding. */
+if (location.pathname.indexOf('/the-lyon-building/') === 0) location.replace('/the-lyon-building/');
+</script>
+<script data-goatcounter="https://llull.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/llull.css">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--terracotta-deep);text-decoration:none}
+a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
+.wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
+.eyebrow{font-size:.64rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terracotta);line-height:1.6}
+.missing{padding:clamp(3rem,8vw,5.5rem) 0 clamp(1rem,4vw,2rem);max-width:32em}
+.missing h1{font-size:clamp(1.9rem,4.6vw,2.7rem);font-weight:700;line-height:1.12;margin:.6rem 0 1.1rem}
+.missing p:not(.eyebrow){color:var(--ink-mid)}
+.missing .back{display:inline-block;margin-top:1.4rem;font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-head">
+    <a class="wordmark" href="/"><img src="/img/llull-studio-lockup-rings.svg" width="1349" height="432" alt="llUll Studio, home"><img class="reveal" src="/img/llull-studio-solid-compact.svg" width="1349" height="432" alt=""></a>
+  </header>
+
+  <main class="missing">
+    <p class="eyebrow">Not found</p>
+    <h1>Nothing hangs here.</h1>
+    <p>The address may have changed, or the piece was moved. Everything on view is in the gallery.</p>
+    <a class="back" href="/">← Back to the gallery</a>
+  </main>
+
+  <footer class="site-foot">
+    <a class="home" href="/"><img class="mark" src="/favicon.svg" width="22" height="22" alt=""><span>← Gallery</span></a>
+    <span class="meta"><a href="https://www.youtube.com/@llull.studio">YouTube</a><span>© 2026</span></span>
+  </footer>
+
+</div>
+</body>
+</html>
