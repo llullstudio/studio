@@ -50,9 +50,11 @@ html{overflow-x:hidden}
   .site-head .wordmark:hover .reveal{opacity:1;transition-duration:2.2s}
 }
 .site-head .wordmark:focus-visible .reveal{opacity:1;transition-duration:2.2s}
-/* no reveal on page entry: the solid letters appear only on hover (Tony, 2026-12-08) */
+/* page entry, every page and device: the solid letters show, then fade out fast; after that, hover only (Tony, 2026-12-08) */
+.reveal{animation:wm-out 1.6s ease-out .2s backwards}
+@keyframes wm-out{0%,35%{opacity:1}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){
-  .site-head .reveal{opacity:1;transition:none}
+  .reveal{opacity:1;transition:none;animation:none}
 }
 
 /* ── footer ─────────────────────────────────────────────── */
