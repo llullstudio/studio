@@ -7,6 +7,17 @@
 <meta name="description" content="Watercolors of the Lyon Building and its corner of Saint Augustine by Richard Weaver, painted during his twelve years in the building.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://llull.studio/the-lyon-building/the-weaver-gallery/">
+<meta name="theme-color" content="#F1EDE6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Lyon Building">
+<meta property="og:title" content="The Weaver Gallery | The Lyon Building, Saint Augustine">
+<meta property="og:description" content="Watercolors of the Lyon Building and its corner of Saint Augustine by Richard Weaver, painted during his twelve years in the building.">
+<meta property="og:url" content="https://llull.studio/the-lyon-building/the-weaver-gallery/">
+<meta property="og:image" content="https://llull.studio/the-lyon-building/img/share-lyon.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Line drawing of the Lyon Building at the corner of King and Saint George Streets">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,7 +41,7 @@
     <li class="sep" aria-hidden="true">|</li>
     <li><a href="../the-building/">The Building</a></li>
     <li class="sep" aria-hidden="true">|</li>
-    <li><a href="../franklin-w-smith/">Franklin W. Smith</a></li>
+    <li><a href="../franklin-w-smith/">Franklin W.&nbsp;Smith</a></li>
     <li class="sep" aria-hidden="true">|</li>
     <li><a href="../the-weaver-gallery/" aria-current="page">The Weaver Gallery</a></li>
     <li class="sep" aria-hidden="true">|</li>
@@ -42,7 +53,7 @@
   <h1>The Weaver Gallery</h1>
 
   <div class="prose weaver-bio">
-    <p>Dick Weaver is a West Point graduate who served in Vietnam and Thailand, and whom the military knew as “Doodles.” He came to St. Augustine in retirement with his wife, Deme, who grew up here, and they kept a home in the Lyon Building for twelve years. In that time he painted it: the street below, the corner, the view off the balcony toward the plaza.</p>
+    <p>Dick Weaver is a West Point graduate who served in Vietnam and Thailand, and whom the military knew as “Doodles.” He came to St.&nbsp;Augustine in retirement with his wife, Deme, who grew up here, and they kept a home in the Lyon Building for twelve years. In that time he painted it: the street below, the corner, the view off the balcony toward the plaza.</p>
     <p>His watercolors hang on every residential floor, and residents call their hallways the Weaver Galleries. The perspective in these paintings is not a visitor’s. It is a resident’s, looking out from inside.</p>
   </div>
 
@@ -100,7 +111,7 @@
       <button type="button" class="lb-next">Next</button>
       <button type="button" class="lb-close">Close</button>
     </div>
-    <div class="lb-stage"><img alt=""></div>
+    <div class="lb-stage"></div>
     <p class="lb-hint">Click or tap the painting for full detail.</p>
   </dialog>
   <script>
@@ -108,7 +119,8 @@
     var links = Array.prototype.slice.call(document.querySelectorAll(".gallery a[data-caption]"));
     var dlg = document.querySelector(".lightbox");
     if (!dlg || typeof dlg.showModal !== "function") return;
-    var stage = dlg.querySelector(".lb-stage"), img = stage.querySelector("img");
+    var stage = dlg.querySelector(".lb-stage"), img = document.createElement("img");
+    img.alt = ""; stage.appendChild(img);
     var cap = dlg.querySelector(".lb-cap"), hint = dlg.querySelector(".lb-hint"), i = 0;
     function fit() { stage.classList.remove("zoomed"); hint.textContent = "Click or tap the painting for full detail."; }
     function show(n) {
@@ -137,13 +149,20 @@
       if (e.key === "ArrowLeft") show(i - 1);
       if (e.key === "ArrowRight") show(i + 1);
     });
+    var x0 = null;
+    stage.addEventListener("touchstart", function (e) { x0 = stage.classList.contains("zoomed") ? null : e.touches[0].clientX; }, { passive: true });
+    stage.addEventListener("touchend", function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 50) show(i + (dx < 0 ? 1 : -1));
+    });
     dlg.addEventListener("close", function () { img.removeAttribute("src"); fit(); });
   })();
   </script>
 </main>
 
 <footer>
-  <p><a href="../">The Lyon Building</a> · 210 Saint George Street, Saint Augustine, Florida</p>
+  <p><a href="../">The Lyon Building</a> · 210 Saint&nbsp;George Street, Saint&nbsp;Augustine, Florida</p>
   <p>The shops on the ground floor are open to the public. The floors above are private homes.</p>
 </footer>
 
