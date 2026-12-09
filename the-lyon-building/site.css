@@ -192,7 +192,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
 
 @media (max-width: 760px) {
   .hang { flex-direction: column; gap: 56px; margin-bottom: 56px; }
-  .hang .frame, .hang.three .frame.tall, .hang.one .frame { flex: none; width: 100%; }
+  .hang .frame, .hang.three .frame.tall, .hang.one .frame, .hang.one.narrow .frame, .hang.one.wide .frame { flex: none; width: 100%; }
   .hang.three .frame.tall { width: 80%; }
   .hang.two .frame.tall { width: 60%; }
   .hang .frame.kingdoor { width: 47%; }
@@ -243,3 +243,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .masthead img, .frame img { transition: none; }
   .frame a:hover img, .frame a:focus-visible img { transform: none; }
 }
+
+/* Card backs: six cards, each with its own shadow */
+.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 32px; }
+@media (max-width: 760px) { .card-grid { gap: 16px 12px; } .hang.doors { align-items: center; } }
