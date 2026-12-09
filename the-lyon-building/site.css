@@ -96,6 +96,7 @@ footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
   padding: 56px 0; border-top: 1px solid var(--rule);
 }
 .era:nth-of-type(even) { flex-direction: row-reverse; }
+.intro + .era { margin-top: 56px; }
 .era figure { margin: 0; flex: 1 1 380px; max-width: 480px; }
 .era .text { flex: 999 1 360px; min-width: 0; }
 .era .text p { margin: 0 0 18px; }
@@ -109,6 +110,7 @@ footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
   main { padding: 48px 20px 64px; }
   h1 { margin-bottom: 40px; }
   .era { padding: 40px 0; }
+  .intro + .era { margin-top: 40px; }
   .band .pan { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .band .pan img { width: auto; max-width: none; height: 220px; }
   .pan-hint { display: inline; }
