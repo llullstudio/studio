@@ -137,6 +137,23 @@ footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
 .frame a:focus-visible { outline: 2px solid var(--gold); outline-offset: 8px; }
 .frame figcaption { margin: 20px 0 0; text-align: center; font-family: "Sanchez", Georgia, serif; font-size: 17px; font-style: normal; line-height: 1.4; color: var(--espresso); }
 
+/* identity */
+.idgal h2 { text-align: center; margin: 0 0 40px; }
+.idgal h2 + .gallery-hint { margin-top: -24px; }
+.idgal .hang + h2 { margin-top: 24px; padding-top: 64px; border-top: 1px solid var(--rule); }
+.idgal .frame figcaption { font-family: "PT Serif", Georgia, serif; font-style: italic; font-size: 15px; color: var(--muted); max-width: 520px; margin-left: auto; margin-right: auto; }
+.hang.one.narrow .frame { flex: 0 1 560px; }
+.hang.one.wide .frame { flex: 0 1 1000px; }
+.frame.flat img, .frame.flat a:hover img, .frame.flat a:focus-visible img { box-shadow: none; transform: none; }
+.colors { text-align: center; padding-top: 64px; border-top: 1px solid var(--rule); }
+.colors h2 { margin: 0 0 40px; }
+.swatches { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 32px 40px; margin: 0 0 40px; padding: 0; }
+.swatches li { width: 180px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; line-height: 1.4; }
+.swatches .chip { display: block; height: 96px; margin-bottom: 10px; box-shadow: inset 0 0 0 1px rgba(42, 26, 10, 0.18); }
+.swatches strong { font-family: "Sanchez", Georgia, serif; font-weight: 400; font-size: 17px; }
+.swatches .hex { color: var(--muted); font-variant-numeric: tabular-nums; }
+.type-note { font-size: 15px; color: var(--muted); margin: 0; }
+
 .lightbox {
   width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
   background: #1E140A; color: var(--cream);
@@ -162,6 +179,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .hang { flex-direction: column; gap: 56px; margin-bottom: 56px; }
   .hang .frame, .hang.three .frame.tall, .hang.one .frame { flex: none; width: 100%; }
   .hang.three .frame.tall { width: 80%; }
+  .hang.two .frame.tall { width: 60%; }
   .lb-bar { flex-wrap: wrap; justify-content: center; }
   .lb-cap { order: -1; flex-basis: 100%; }
 }
