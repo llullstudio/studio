@@ -80,7 +80,7 @@ footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
 .pan-hint { display: none; }
 
 /* split rows: picture beside text */
-.split { display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start; padding: 0 0 72px; }
+.split { display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start; padding: 0 0 56px; }
 .split.reverse { flex-direction: row-reverse; }
 .split figure { margin: 0; flex: 1 1 440px; max-width: 600px; }
 .split.lead figure { flex: 1 1 630px; max-width: 680px; }
@@ -89,6 +89,11 @@ footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
 .split .text h2 { margin-top: 4px; }
 .split .text p { margin: 0 0 22px; }
 .split .text p + h2 { margin-top: 40px; }
+.split.textonly .text { flex: 0 1 720px; max-width: 720px; margin: 0 auto; }
+/* the same thin rule between a page's sections as between the eras on the landing page */
+main > .split + .split, main > .split + .map, main > .map + .split, main > .split + .band {
+  border-top: 1px solid var(--rule); padding-top: 56px; margin-top: 0;
+}
 
 /* history */
 .era {
@@ -111,6 +116,8 @@ footer a { color: var(--espresso); font-family: "Sanchez", Georgia, serif; }
   h1 { margin-bottom: 40px; }
   .era { padding: 40px 0; }
   .intro + .era { margin-top: 40px; }
+  .split { padding-bottom: 40px; }
+  main > .split + .split, main > .split + .map, main > .map + .split, main > .split + .band { padding-top: 40px; }
   .band .pan { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .band .pan img { width: auto; max-width: none; height: 220px; }
   .pan-hint { display: inline; }
@@ -187,7 +194,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
 }
 
 /* Map with pins (The Building) */
-.map { margin: 0 auto 96px; max-width: 1180px; }
+.map { margin: 0 auto 56px; max-width: 1180px; }
 .map-frame { position: relative; }
 .map-frame img { display: block; width: 100%; height: auto; }
 .pins { list-style: none; margin: 0; padding: 0; }
@@ -220,6 +227,7 @@ body:has(.lightbox[open]) { overflow: hidden; }
   .pin .n { top: -18px; font-size: 10px; line-height: 10px; }
   .pin.lyon .n { top: -21px; font-size: 11px; line-height: 11px; }
   .map-key { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; font-size: 15px; }
+  .map { margin-bottom: 40px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
