@@ -68,3 +68,22 @@ html{overflow-x:hidden}
 .site-foot .home{display:inline-flex;align-items:center;gap:.65rem}
 .site-foot .mark{display:block;width:1.4rem;height:1.4rem;flex:none}
 .site-foot .meta{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem}
+
+/* ── dark mode (Tony, 2026-12-12) ─────────────────────────────
+   Follows the system appearance. The pages declare "light dark" (meta + this rule), so Safari's
+   Adaptive Dark Mode leaves them alone and this palette is used instead of an automatic inversion.
+   :root:root outranks each page's own :root block, which loads after this file.
+   Brand images switch through <picture> sources (*-dark.svg / *-dark.webp). */
+:root{color-scheme:light dark}
+picture{display:contents}
+picture source{display:none}      /* else an empty <source> becomes a flex item and shifts footers */
+@media (prefers-color-scheme:dark){
+  :root:root{
+    --paper:#161310; --paper-2:#201b17; --paper-3:#2a241f;
+    --ink:#ece5dc; --ink-mid:#c9bfb4; --ink-soft:#988d82;
+    --terracotta:#d07a5c; --terracotta-deep:#e3967a; --burgundy:#d99a8c;
+    --rule:rgba(236,229,220,.14); --rule-soft:rgba(236,229,220,.08);
+  }
+  .site-head .wordmark::before{background-image:url(/img/wordmark-ridges-dark.webp)}
+  .masthead .lockup::before{background-image:url(/img/masthead-ridges-dark.webp)}
+}
