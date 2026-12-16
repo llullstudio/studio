@@ -67,7 +67,7 @@ html{overflow-x:hidden}
 .site-foot a:hover{color:var(--ink)}
 .site-foot .home{display:inline-flex;align-items:center;gap:.65rem}
 .site-foot .mark{display:block;width:1.4rem;height:1.4rem;flex:none}
-.site-foot .meta{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem}
+.site-foot .meta{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;margin-left:auto}
 
 /* ── dark mode (Tony, 2026-12-12) ─────────────────────────────
    Follows the system appearance. The pages declare "light dark" (meta + this rule), so Safari's
