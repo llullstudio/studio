@@ -31,7 +31,7 @@ html{overflow-x:hidden}
   border-bottom:1px solid var(--rule);
 }
 .site-head .wordmark{position:relative;display:block;width:max-content;line-height:0;isolation:isolate;border:0;-webkit-tap-highlight-color:transparent}
-.site-head .wordmark img{display:block;height:var(--wm);width:auto}
+.site-head .wordmark img{display:block;height:var(--wm);width:auto;background:none}
 .site-head .wordmark::before{
   content:"";position:absolute;z-index:-1;
   top:calc(-1 * var(--mt));bottom:calc(-1 * var(--mb));
