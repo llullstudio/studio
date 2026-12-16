@@ -18,7 +18,7 @@
 <meta property="og:title" content="Semantic Mirror">
 <meta property="og:description" content="A framed artwork that listens to a conversation and reflects its gist, not its words, as a living picture. Freeze it, and the meaning can be read back from the image.">
 <meta property="og:url" content="https://llull.studio/semantic-mirror/">
-<meta property="og:image" content="https://llull.studio/semantic-mirror/framed-jellies.jpg">
+<meta property="og:image" content="https://llull.studio/semantic-mirror/home-jellies.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/css/llull.css">
 <style>
@@ -48,6 +48,7 @@ figcaption{margin-top:.6rem;font-size:.8rem;font-style:italic;color:var(--ink-so
 .epigraph p:not(.eyebrow){font-size:1.2rem;font-style:italic;line-height:1.45;color:var(--ink)}
 .epigraph cite{display:block;margin-top:.35rem;font-size:.8rem;font-style:normal;color:var(--ink-soft);line-height:1.5}
 .framed video{box-shadow:0 0 0 1px rgba(26,22,19,.10),0 16px 36px -18px rgba(26,22,19,.36)}
+@media (prefers-color-scheme:dark){.framed video{box-shadow:none;background:none}}  /* night: the screen hangs on the page's own dark wall */
 
 /* sections */
 .more{margin-top:clamp(3.5rem,8vw,5.5rem);padding-top:clamp(2rem,5vw,3rem);border-top:1px solid var(--rule)}
@@ -104,8 +105,8 @@ figcaption{margin-top:.6rem;font-size:.8rem;font-style:italic;color:var(--ink-so
     </div>
 
     <figure class="framed">
-      <video autoplay muted loop playsinline preload="metadata" poster="framed-jellies.jpg" width="1320" height="1092" aria-label="Semantic Mirror on a gallery wall in a gilt frame: glowing jellyfish drift in a slow current.">
-        <source src="framed-jellies.mp4" type="video/mp4">
+      <video id="hero" autoplay muted loop playsinline preload="metadata" poster="home-jellies.jpg" width="1320" height="1092" aria-label="Semantic Mirror at home, on a flat screen in a thin oak frame: glowing jellyfish drift in a slow current.">
+        <source src="home-jellies.mp4" type="video/mp4">
       </video>
     </figure>
   </main>
@@ -168,6 +169,18 @@ figcaption{margin-top:.6rem;font-size:.8rem;font-style:italic;color:var(--ink-so
 <script>
 // visitors who ask for less motion get the still
 if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
+// night: the same screen at home with the lights off, chosen by the system appearance
+(() => {
+  const v = document.getElementById('hero'), dark = matchMedia('(prefers-color-scheme: dark)');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const set = () => {
+    const n = dark.matches ? 'home-jellies-night' : 'home-jellies';
+    if (v.currentSrc.endsWith(n + '.mp4')) return;
+    v.poster = n + '.jpg'; v.src = n + '.mp4'; v.load();
+    if (!still) v.play().catch(() => {});
+  };
+  set(); dark.addEventListener('change', set);
+})();
 </script>
 </body>
 </html>
