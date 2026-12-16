@@ -9,17 +9,16 @@
 <meta name="theme-color" content="#161310" media="(prefers-color-scheme: dark)">
 <title>Semantic Mirror · llUll Studio</title>
 <script data-goatcounter="https://llull.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<meta name="description" content="Semantic Mirror: A framed artwork that turns the gist of a conversation, not its words, into slowly evolving forms. Freeze it, and the meaning can be read back from the image. The film runs on a scripted conversation.">
+<meta name="description" content="Semantic Mirror: a framed artwork that listens to a conversation and reflects its gist, not its words, as a living picture. Freeze it, and the meaning can be read back from the image.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://llull.studio/semantic-mirror/">
-<meta property="og:type" content="video.other">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="llUll Studio">
 <meta property="og:title" content="Semantic Mirror">
-<meta property="og:description" content="A framed artwork that turns the gist of a conversation, not its words, into slowly evolving forms. Freeze it, and the meaning can be read back from the image. The film runs on a scripted conversation.">
+<meta property="og:description" content="A framed artwork that listens to a conversation and reflects its gist, not its words, as a living picture. Freeze it, and the meaning can be read back from the image.">
 <meta property="og:url" content="https://llull.studio/semantic-mirror/">
-<meta property="og:image" content="https://llull.studio/img/semantic-mirror.jpg">
-<meta property="og:video" content="https://llull.studio/semantic-mirror/semantic-mirror.mp4">
+<meta property="og:image" content="https://llull.studio/semantic-mirror/framed-jellies.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/css/llull.css">
 <style>
@@ -37,35 +36,44 @@ a{color:var(--terracotta-deep);text-decoration:none}
 a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
 .wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
 .eyebrow{font-size:.64rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terracotta);line-height:1.6}
+img,video{display:block;width:100%;height:auto;background:var(--paper-2)}
+figcaption{margin-top:.6rem;font-size:.8rem;font-style:italic;color:var(--ink-soft);line-height:1.5}
 
-
-.piece{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:clamp(2rem,5vw,4.5rem);
-  align-items:start;padding:clamp(2.5rem,6vw,4rem) 0 0}
-.text h1{font-size:clamp(1.9rem,4.6vw,2.7rem);font-weight:700;line-height:1.12;margin:.6rem 0 1.1rem;text-wrap:balance}
+/* the piece */
+.piece{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.28fr);gap:clamp(2rem,5vw,4rem);align-items:start;padding:clamp(2.5rem,6vw,4rem) 0 0}
+.text h1{font-size:clamp(1.9rem,4.6vw,2.7rem);font-weight:700;line-height:1.12;margin:.6rem 0 1.4rem;text-wrap:balance}
 .text p:not(.eyebrow){color:var(--ink-mid);max-width:32em}
 .text p + p{margin-top:1rem}
-.note{font-size:.86rem;font-style:italic;color:var(--ink-soft)}
+.epigraph{margin:0 0 1.5rem;padding-left:1.1rem;border-left:2px solid var(--terracotta)}
+.epigraph p:not(.eyebrow){font-size:1.2rem;font-style:italic;line-height:1.45;color:var(--ink)}
+.epigraph cite{display:block;margin-top:.35rem;font-size:.8rem;font-style:normal;color:var(--ink-soft);line-height:1.5}
+.framed video{box-shadow:0 0 0 1px rgba(26,22,19,.10),0 16px 36px -18px rgba(26,22,19,.36)}
 
-.player video{display:block;width:100%;height:auto;aspect-ratio:3/4;background:var(--paper-2);
-  box-shadow:0 0 0 1px rgba(26,22,19,.10),0 16px 36px -18px rgba(26,22,19,.36)}
-.player figcaption{margin-top:.85rem;font-size:.8rem;font-style:italic;color:var(--ink-soft);line-height:1.6}
-
-
+/* sections */
 .more{margin-top:clamp(3.5rem,8vw,5.5rem);padding-top:clamp(2rem,5vw,3rem);border-top:1px solid var(--rule)}
 .more h2{font-size:clamp(1.3rem,2.6vw,1.6rem);font-weight:700;line-height:1.2;margin:.55rem 0 .8rem;text-wrap:balance}
-.more p:not(.eyebrow){color:var(--ink-mid);max-width:34em}
-.more figure img{display:block;width:100%;height:auto;aspect-ratio:1/1;background:var(--paper-2);box-shadow:0 0 0 1px rgba(26,22,19,.10)}
-.more figcaption{margin-top:.55rem;font-size:.8rem;font-style:italic;color:var(--ink-soft);line-height:1.45}
+.more > p:not(.eyebrow),.began p:not(.eyebrow){color:var(--ink-mid);max-width:38em}
+.more figure img{box-shadow:0 0 0 1px rgba(26,22,19,.10)}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,3.5vw,2.5rem);margin-top:1.8rem}
+.four img{aspect-ratio:1/1;object-fit:cover}
+.four figcaption b{display:block;font-size:1rem;font-style:normal;color:var(--ink);margin-bottom:.1rem}
+.four figcaption{font-size:.86rem;color:var(--ink-mid);max-width:34em}
+.read{margin-top:clamp(2rem,4vw,2.75rem);padding:clamp(1.4rem,3vw,2rem);background:var(--paper-2);text-align:center}
+.read p:not(.eyebrow){font-size:clamp(1.02rem,2.1vw,1.25rem);font-style:italic;line-height:1.6;margin-top:.5rem;text-wrap:balance}
+.read small{display:block;margin-top:.7rem;font-size:.8rem;color:var(--ink-soft)}
 .strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.75rem,2vw,1.25rem);margin-top:1.6rem}
-.skin{display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.strip img{aspect-ratio:1/1;object-fit:cover}
+.began{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,22rem);gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.began p + p:not(.eyebrow){margin-top:1rem}
+.began video{aspect-ratio:3/4;box-shadow:0 0 0 1px rgba(26,22,19,.10)}
 
 @media (max-width:52rem){
-  .piece{grid-template-columns:1fr}
-  .player{max-width:26rem}
+  .piece,.began{grid-template-columns:1fr}
+  .framed{order:-1}
   .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .skin{grid-template-columns:1fr}
-  .skin figure{max-width:22rem}
+  .began figure{max-width:24rem}
 }
+@media (max-width:34rem){.four{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -77,41 +85,65 @@ a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
 
   <main class="piece">
     <div class="text">
-      <p class="eyebrow">Installation · Proof of concept</p>
+      <p class="eyebrow">Installation · Working prototype</p>
       <h1>Semantic Mirror</h1>
-      <p>Semantic Mirror is a framed artwork for a gallery or a home. It listens to the conversation around it and answers with abstract forms that grow, bristle, warm and fade. This one, the biomorph, is never blank. At rest it lies dormant, with a faint pulse, and in silence it settles back to that rest.</p>
-      <p>It reflects the gist, not the words. A dry remark drains the color; warmth swells; an insult grows thorns, which retract when it's taken back. Woven into each image is a compact record of what was said, so a snapshot of the piece can be decoded back into its gist. The art may express more than was said; the record never claims more.</p>
-      <p>It hears before it understands. A soft glow at the edge of the frame answers any voice at once; the forms change only when there is enough to go on. By design, whispers go unheard. It keeps no audio or transcript, doesn't tell voices apart, and records no names, numbers or other details that could identify anyone.</p>
-      <p>In this demonstration, two visitors test the piece until their game turns into something real. The conversation is scripted and the voices are generated; listening in real time is the next step.</p>
-      <p class="note">Gallery demonstration. Sound on.</p>
+      <blockquote class="epigraph">
+        <p>“the mirror with a memory”</p>
+        <cite>Oliver Wendell Holmes, on photography, 1859</cite>
+      </blockquote>
+      <p>Semantic Mirror is a framed artwork for a gallery or a home. It listens to the conversation around it and answers with a living picture: brambles, a garden, a tank of jellyfish, flowers in a vase. When the room goes quiet, it settles back to rest.</p>
+      <p>It reflects the gist, not the words. Woven into each picture is a compact record of what was said, so a snapshot of the piece can be decoded back into its gist. The art may express more than was said; the record never claims more.</p>
+      <p>It now listens in real time, and runs entirely on one computer. What it hears never leaves the room. By design, whispers go unheard, voices aren't told apart, and names and numbers are left out. It keeps no audio and no transcript.</p>
     </div>
 
-    <figure class="player">
-      <video controls playsinline preload="metadata" poster="poster.jpg" width="1080" height="1440">
-        <source src="semantic-mirror.mp4" type="video/mp4">
+    <figure class="framed">
+      <video autoplay muted loop playsinline preload="metadata" poster="framed-jellies.jpg" width="1320" height="1092" aria-label="Semantic Mirror on a gallery wall in a gilt frame: glowing jellyfish drift in a slow current.">
+        <source src="framed-jellies.mp4" type="video/mp4">
       </video>
     </figure>
   </main>
 
-  <section class="more states" aria-labelledby="states-h">
-    <p class="eyebrow">Biomorph · From the film</p>
-    <h2 id="states-h">Four frozen moments</h2>
-    <p>Each frame carries its record in the roots, the field of marks under the stem. The decoder reads only that; the forms above are free to interpret.</p>
-    <div class="strip">
-      <figure><img src="state-warm.webp" width="480" height="480" loading="lazy" alt="The biomorph after a kind remark: a red core with forms reaching out on long stems."><figcaption>Warmth</figcaption></figure>
-      <figure><img src="state-thorns.webp" width="480" height="480" loading="lazy" alt="The biomorph after an insult: thorns along the top edge of the frame, the core gone purple."><figcaption>An insult grows thorns</figcaption></figure>
-      <figure><img src="state-rest.webp" width="480" height="480" loading="lazy" alt="The biomorph in silence: a small core and faded husks, settling back toward rest."><figcaption>Silence: settling toward rest</figcaption></figure>
-      <figure><img src="state-bloom.webp" width="480" height="480" loading="lazy" alt="The biomorph in full growth: a flower, an eye-form and pale leaves linked by red tendrils above a dense field of roots."><figcaption>The game turns real</figcaption></figure>
+  <section class="more" aria-labelledby="four-h">
+    <p class="eyebrow">One moment · Four skins</p>
+    <h2 id="four-h">The same gist, four reflections</h2>
+    <p>Someone wants to be closer to a parent, and fears losing the life they have here. Each skin grows that moment in its own way.</p>
+    <div class="four">
+      <figure><img src="skin-brambles.webp" width="1200" height="1200" loading="lazy" alt="Brambles in pale morning light: two canes rise from one root. One arches up into small white blossoms; the other coils into a cage around a cluster of dark berries."><figcaption><b>Brambles</b>One cane reaches out and blossoms. The other coils into a cage around what it's afraid to lose.</figcaption></figure>
+      <figure><img src="skin-garden.webp" width="1200" height="1200" loading="lazy" alt="A flat, patterned garden: a leafy stem bends up to a coral flower, and a large black dotted head stands at the left behind a dark fringe."><figcaption><b>Garden</b>A leafy stem bends up to the coral flower. What's feared stands behind a dark fringe.</figcaption></figure>
+      <figure><img src="skin-jellies.webp" width="1200" height="1200" loading="lazy" alt="A dark blue tank of glowing jellyfish. A large rose moon jelly hangs near the middle; a violet crystal jelly with a string of green lights drifts at the left."><figcaption><b>Jellies</b>The parent is the rose moon jelly, drawn toward the middle. The fear is the violet one, strung with lights.</figcaption></figure>
+      <figure><img src="skin-vase.webp" width="1200" height="1200" loading="lazy" alt="A white vase with cobalt bands on a rosewood stand against old silk. Two apricot blooms stand tall on the right; a smaller violet stem leans away on the left."><figcaption><b>Vase</b>The wish stands tall in apricot. The fear is smaller, violet, and leans away.</figcaption></figure>
+    </div>
+    <div class="read">
+      <p class="eyebrow">Read back from the pictures</p>
+      <p>“Someone wants to be closer to a parent. Someone fears losing their life here.”</p>
+      <small>Decoded by software. All four give the same record.</small>
     </div>
   </section>
 
-  <section class="more skin" aria-labelledby="birds-h">
-    <figure><img src="skin-birds.webp" width="960" height="960" loading="lazy" alt="Trial still for the Birds skin: two white origami birds, one perched and one in flight, on twine wires strung between wooden posts against a pale grey sky."><figcaption>Trial still</figcaption></figure>
-    <div>
-      <p class="eyebrow">Another skin · In development</p>
-      <h2 id="birds-h">Birds</h2>
-      <p>Same gist, different skin. Folded-paper birds arrive, sit together, preen and leave along old wires, and carry what is said. The sky and the light carry the mood; small drifting marks keep the record. A bird that fades unfolds into a flat sheet and drifts down.</p>
+  <section class="more" aria-labelledby="hid-h">
+    <p class="eyebrow">The memory</p>
+    <h2 id="hid-h">Hidden in plain sight</h2>
+    <p>The record isn't a code stamped on the picture. It is part of the scene, carried by things small enough to overlook.</p>
+    <div class="strip">
+      <figure><img src="mark-brambles.webp" width="560" height="560" loading="lazy" alt="Close-up of the brambles: gold specks of pollen among the leaves."><figcaption>Brambles: where each speck of gold pollen hangs</figcaption></figure>
+      <figure><img src="mark-garden.webp" width="560" height="560" loading="lazy" alt="Close-up of the garden: small gold dots among the gray ones."><figcaption>Garden: the gold dots among the gray</figcaption></figure>
+      <figure><img src="mark-jellies.webp" width="560" height="560" loading="lazy" alt="Close-up of the tank: tiny copepods drifting in the water."><figcaption>Jellies: which way each tiny copepod swims</figcaption></figure>
+      <figure><img src="mark-vase.webp" width="560" height="560" loading="lazy" alt="Close-up of the vase: cobalt bands of small waves of different heights."><figcaption>Vase: the height of each cobalt wave</figcaption></figure>
     </div>
+  </section>
+
+  <section class="more began" aria-labelledby="film-h">
+    <div>
+      <p class="eyebrow">Proof of concept · Biomorph</p>
+      <h2 id="film-h">Where it began</h2>
+      <p>Before it could listen, the piece was a film: the proof of concept, in its first skin, the Biomorph. Two visitors test it until their game turns into something real. Warmth swells; an insult grows thorns, which retract when it's taken back.</p>
+      <p>The conversation is scripted and the voices are generated. Sound on.</p>
+    </div>
+    <figure>
+      <video controls playsinline preload="none" poster="poster.jpg" width="1080" height="1440">
+        <source src="semantic-mirror.mp4" type="video/mp4">
+      </video>
+    </figure>
   </section>
 
   <footer class="site-foot">
@@ -120,5 +152,9 @@ a:focus-visible{outline:2px solid var(--terracotta-deep);outline-offset:3px}
   </footer>
 
 </div>
+<script>
+// visitors who ask for less motion get the still
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
+</script>
 </body>
 </html>
