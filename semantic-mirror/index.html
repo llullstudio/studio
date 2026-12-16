@@ -54,6 +54,13 @@ figcaption{margin-top:.6rem;font-size:.8rem;font-style:italic;color:var(--ink-so
 .more h2{font-size:clamp(1.3rem,2.6vw,1.6rem);font-weight:700;line-height:1.2;margin:.55rem 0 .8rem;text-wrap:balance}
 .more > p:not(.eyebrow),.began p:not(.eyebrow){color:var(--ink-mid);max-width:38em}
 .more figure img{box-shadow:0 0 0 1px rgba(26,22,19,.10)}
+/* credits: small and muted, like the captions */
+.credits{margin-top:clamp(3rem,7vw,4.5rem);padding-top:clamp(1.5rem,4vw,2rem);border-top:1px solid var(--rule)}
+.credits h2{font-size:.66rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:.7rem}
+.credits p{font-size:.8rem;font-style:italic;line-height:1.6;color:var(--ink-soft);max-width:44em}
+.credits p + p{margin-top:.5rem}
+.credits a{color:var(--terracotta-deep);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:var(--rule)}
+.credits a:hover{text-decoration-color:currentColor}
 .four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,3.5vw,2.5rem);margin-top:1.8rem}
 .four img{aspect-ratio:1/1;object-fit:cover}
 .four figcaption b{display:block;font-size:1rem;font-style:normal;color:var(--ink);margin-bottom:.1rem}
@@ -144,6 +151,12 @@ figcaption{margin-top:.6rem;font-size:.8rem;font-style:italic;color:var(--ink-so
         <source src="semantic-mirror.mp4" type="video/mp4">
       </video>
     </figure>
+  </section>
+
+  <section class="credits" aria-labelledby="credits-h">
+    <h2 id="credits-h">Credits</h2>
+    <p>The flowers in the Vase are painted by <a href="https://github.com/LingDong-/nonflowers">Nonflowers</a>, © 2018 Lingdong Huang, used under the MIT License.</p>
+    <p>The water light in the Jellies draws on ideas from <a href="https://github.com/Noniv/abyssal-garden">Abyssal Garden</a> by Maksymilian Dendura (MIT License); none of its code is used.</p>
   </section>
 
   <footer class="site-foot">
